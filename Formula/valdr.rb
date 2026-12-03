@@ -1,21 +1,21 @@
 class Valdr < Formula
   desc "Valdr CLI for project orchestration"
   homepage "https://github.com/projectviking-ai/valdr"
-  version "0.4.2"
+  version "0.4.3"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/projectviking-ai/valdr-releases/releases/download/v0.4.2/valdr-v0.4.2-macos-arm64.tar.gz"
-    sha256 "62ea22ef8e0fd90f6f70e144c53cbc022a30fa8aef21e6873c1dc2fffc50e0b3"
+    url "https://github.com/projectviking-ai/valdr-releases/releases/download/v0.4.3/valdr-v0.4.3-macos-arm64.tar.gz"
+    sha256 "19195ecb7e2cf52674456d56f997496baa38712029a9870e0b6928eeca3a0d82"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/projectviking-ai/valdr-releases/releases/download/v0.4.2/valdr-v0.4.2-linux-arm64.tar.gz"
-      sha256 "b51f33f95e506051e72a1467adcc6372ec4a96ca3258badf6a747a301538af77"
+      url "https://github.com/projectviking-ai/valdr-releases/releases/download/v0.4.3/valdr-v0.4.3-linux-arm64.tar.gz"
+      sha256 "777ba657b7eaa9d5aa6a503f6541a92c23ab975fca31c7e63cc11fc0f6d4ea0d"
     elsif Hardware::CPU.intel?
-      url "https://github.com/projectviking-ai/valdr-releases/releases/download/v0.4.2/valdr-v0.4.2-linux-x64.tar.gz"
-      sha256 "0a06822231dfef8ef162a7fad89b9699e685f588a911ba3ea5b1f26272ecc6ae"
+      url "https://github.com/projectviking-ai/valdr-releases/releases/download/v0.4.3/valdr-v0.4.3-linux-x64.tar.gz"
+      sha256 "7d83932760b482bdfee929b4126435594107d76cf8d29f093a02bed41cbd364a"
     end
   end
 
